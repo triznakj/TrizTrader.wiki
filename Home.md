@@ -1,0 +1,3 @@
+Welcome to the TrizTrader wiki!
+
+This is my pet project for the summer of 2016. Between graduating school and starting my full-time job with Groupon, I wanted to stay sharp with my server/webapp skills. This repo is a node.js back-end, rails front-end fake stock trading platform that uses an express server and a mongo db. To run, open up three command prompts and begin mongo, run npm start in the backend directory, and run rails s -p $port in the TT_Front directory. It's very much a work in progress still.
